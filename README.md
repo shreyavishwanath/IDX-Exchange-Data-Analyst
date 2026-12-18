@@ -7,6 +7,7 @@ Final dashboards:
 
 
 A quick overview of what was accomplished each week (descriptions based off of provided materials)
+
 Week 1: Script concatenates all monthly files into separate sold and listing files, maintaining only entries with Residential property type.
 
 Weeks 2-3: Filter dataset, document unique property types, and create a null-count summary table. Work with FRED, resample to monthly averages, and merge back into dataset.
